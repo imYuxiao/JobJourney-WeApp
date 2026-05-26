@@ -1,0 +1,38 @@
+<!--pages/forget/forget.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+    <view slot="content">忘记密码</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<view class="parent_catainer" style="margin-top: 50rpx;">
+    <view class="page-body">
+        <form catchsubmit="formSubmit" catchreset="formReset">
+            <view class=" weui-cell weui-cell_input">
+                <view class=" cu-form-group shadow " style="left: 40rpx; width: 650rpx; position: relative; opacity: 0.7;">
+                    <view class="xl cuIcon-people ">：</view>
+                    <input style=" text-indent: 1em;" placeholder="请输入用户名" bindinput="inputName"></input>
+                </view>
+            </view>
+            <view class=" weui-cell weui-cell_input">
+                <view class="cu-form-group shadow" style="left: 40rpx; width: 650rpx; position: relative;  opacity: 0.7">
+                    <view class="cuIcon-lock xl">：</view>
+                    <input style="text-indent: 1em;" type="password" placeholder="请输入手机号" bindinput="inputPhone"></input>
+                </view>
+            </view>
+            <view class="weui-cell weui-cell_input">
+                <view class="shadow cu-form-group" style="left: 40rpx; width: 650rpx; position: relative;  opacity: 0.7">
+                    <view class="cuIcon-lock xl">：</view>
+                    <input style="text-indent: 1em;" type="password" placeholder="请输入新密码" bindinput="confirm"></input>
+                </view>
+            </view>
+            <view class="weui-cell weui-cell_input">
+                <view class="shadow cu-form-group" style="left: 40rpx; width: 650rpx; position: relative;  opacity: 0.7">
+                    <view class="cuIcon-lock xl">：</view>
+                    <input style="text-indent: 1em;" type="password" placeholder="请确认密码" bindinput="confirm"></input>
+                </view>
+            </view>
+        </form>
+    </view>
+</view>
+<button style="opacity: {{0.7}} ;width: 500rpx; position: relative;left: 120rpx;margin-top: 50rpx;" class="bg-cyan light justify-center cu-btn   lg" bindtap="change">修改密码</button>

@@ -1,0 +1,52 @@
+<!--pages/skills-info/skills-info.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+    <view slot="content">岗位详情</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.3}}; "></image>
+
+<view class="cu-card article {{isCard?'no-card':'margin'}} margin-top" data-news="{{item}}">
+  <view class="cu-item shadow" style="background-color: transparent;">
+    <view class="title" style="font-size: 17px; font-family: 'SimHei', '黑体', sans-serif; font-weight: 600;">
+      <view class="text-cut">{{news.title}}</view>
+    </view>
+    <view class="content">
+      <view class="desc" style="font-size: 14px; font-family: 'SimHei', '黑体', sans-serif;">
+        <view>{{news.pay}}/{{news.unit}}</view>
+        
+        <view class="tag-list">
+          <view wx:for="{{news.tagList}}" wx:key="index">
+            <view class="cu-tag bg-yellow light sm round" style="font-size: 12px; font-family: 'SimHei', '黑体', sans-serif;">{{item}}</view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
+
+
+<view class="cu-timeline margin-xs radius-lg" data-news="{{item}}" style="background-color: transparent;"> 
+  <view class="flex justify-between margin-top-xs" data-news="{{item}}">
+    <view class="flex padding-left-sm">
+      <view class="cu-avatar round" style="background-image:url(https://image.meiye.art/FhHGe9NyO0uddb6D4203jevC_gzc?imageMogr2/thumbnail/450x/interlace/1);">
+      </view>
+      <view class="text-gray text-sm padding-left-sm">
+        <view class="text-lg text-black" style="font-family: 'SimSun', '宋体', sans-serif; font-weight: 600; font-size: 16px;">{{news.publisher}}</view>
+        <view class="text-sm" style="font-family: 'SimSun', '宋体', sans-serif; color: #999; font-size: 12px;">4小时前</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="padding-sm text-lg margin-top-sm" style="background-color: transparent;">
+    <text style="font-family: 'SimSun', '宋体', sans-serif; line-height: 1.8; font-size: 14px; color: #333;">{{news.content}}</text>
+    <view class="bg-white margin-tb-sm" style="background-color: transparent;">
+      <view class="bg-img radius" style="background-image: url('https://image.meiye.art/FlqKg5bugFQD5Qzm_QhGM7ET4Mtx?imageMogr2/thumbnail/450x/interlace/1');height: 360rpx;">
+      </view>
+    </view>
+    <text style="font-family: 'SimSun', '宋体', sans-serif; line-height: 1.8; font-size: 12px; color: #555;">请您遵守平台规定，保证信息真实可靠！</text>
+  </view>
+</view>
+
+
+
+

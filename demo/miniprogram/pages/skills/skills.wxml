@@ -1,0 +1,24 @@
+<!-- pages/skills/skills.wxml -->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}" style="position: relative; z-index: 1;">
+    <view slot="content">发现兼职机会</view>
+</cu-custom>
+
+<!-- 背景图片设置 z-index 为 -1，确保它位于页面底层 -->
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: 0.3; z-index: -1;"></image>
+
+<view class="margin-lr" wx:for="{{newList}}" wx:key="item">
+    <view class="flex padding-top-xs justify-between" bindtap="goToDetail" data-skills="{{item}}">
+        <view class="flex padding-top-xs">
+            <text class="text-xl text-black">{{item.title}}</text>
+            <view class="cu-tag bg-orange sm radius" wx:if="{{item.tag}}">{{item.tag}}</view>
+        </view>
+        <text class="text-xxl text-yellow padding-top-xs"><text class="text-bold">{{item.pay}}</text><text class="text-gray text-lg">/{{item.unit}}</text></text>
+    </view>
+    <view class="flex padding-bottom-sm justify-start">
+        <text class="text-gray"><text class="cuIcon-location"></text> {{item.location}}</text>
+        <text class="margin-left-lg text-gray"><text class="cuIcon-time"></text> {{item.time}}</text>
+    </view>
+    <view class="flex solid-bottom padding-bottom justify-start">
+        <view class="cu-tag line-yellow radius" wx:for="{{item.tagList}}" wx:key="item">{{item}}</view>
+    </view>
+</view>

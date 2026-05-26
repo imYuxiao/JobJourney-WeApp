@@ -1,0 +1,21 @@
+/* pages/skills-info/skills-info.wxss */
+/* 标签容器使用 flexbox */
+/* 在pay和unit后添加一个间距 */
+.desc > view:nth-of-type(1) {
+    margin-bottom: 10px; /* 调整这个值来控制空行的高度 */
+  }
+  
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;  /* 可选，允许换行 */
+    gap: 0px;         /* 标签之间的间隔 */
+  }
+  
+  /* 标签样式 */
+  .cu-tag {
+    margin-right: 8px; /* 标签之间的右边距 */
+  }
+
+
+  
+  

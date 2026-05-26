@@ -1,0 +1,37 @@
+<!--pages/note/note.wxml-->
+<!--pages/template/news/news03/news03.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">通知公告</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.3}}; "></image>
+
+<view class="cu-timeline margin-xs radius-lg">
+
+  <view class="padding-sm text-center">
+    <text class="text-xxl text-bold text-black">平台公告</text>
+  </view>
+
+  <view class="flex justify-between margin-top-xs">
+    <view class="flex padding-left-sm">
+      <view class="cu-avatar round" style="background-image:url(https://image.meiye.art/FhHGe9NyO0uddb6D4203jevC_gzc?imageMogr2/thumbnail/450x/interlace/1);">
+      </view>
+      <view class="text-gray text-sm padding-left-sm">
+        <view class="text-lg text-black">求职平台</view>
+        <view class="">4小时前</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="padding-sm text-lg margin-top-sm">
+    <text style="line-height: 48rpx;">为更好为广大求职者提供便捷的求职服务，请您知悉以下事项！</text>
+    <view class="bg-white margin-tb-sm">
+      <view class="bg-img radius" style="background-image: url('https://image.meiye.art/FlqKg5bugFQD5Qzm_QhGM7ET4Mtx?imageMogr2/thumbnail/450x/interlace/1');height: 360rpx;">
+      </view>
+    </view>
+    <text style="line-height: 48rpx;">请您遵守平台规定，保证信息真实可靠！
+    </text>
+  </view>
+ 
+</view>
+

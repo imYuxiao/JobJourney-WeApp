@@ -1,0 +1,130 @@
+
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">在线简历</view>
+  <view style="font-size: 30rpx;" class="icon-back" slot="backText">返回</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg2.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.1}}; "></image>
+
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">姓名</view>
+    <input value="{{input1}}" bindinput="input1" placeholder="请输入姓名"></input>
+  </view>
+
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">年龄</view>
+    <input value="{{input2}}" bindinput="input2" placeholder="请输入年龄"></input>
+  </view>
+
+  <view class="cu-form-group">
+    <text class="cuIcon-title text-blue "></text>
+    <view class="title">性别</view>
+    <picker bindchange="PickerChange2" value="{{index2}}" range="{{picker2}}">
+      <view class="picker">
+        {{index2==null?'请选择性别':picker2[index2]}}
+      </view>
+    </picker>
+  </view>
+
+  <view class="cu-form-group">
+    <text class="cuIcon-title text-blue "></text>
+    <view class="title">学历</view>
+    <picker bindchange="PickerChange" value="{{index}}" range="{{picker}}">
+      <view class="picker">
+        {{index?picker[index]:'请选择学历'}}
+      </view>
+    </picker>
+  </view>
+
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">毕业院校</view>
+    <input value="{{input3}}" bindinput="input3" placeholder="请输入毕业院校"></input>
+  </view>
+
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">专业</view>
+    <input value="{{input4}}" bindinput="input4"placeholder="请输入专业"></input>
+  </view>
+
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">主要教育经历一</view>
+    <input value="{{input5}}" bindinput="input5" placeholder="请输入主要教育经历"></input>
+  </view>
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">主要教育经历二</view>
+    <input value="{{input6}}" bindinput="input6" placeholder="请输入主要教育经历"></input>
+  </view>
+
+  <view class="cu-form-group">
+  <text class="cuIcon-title text-blue "></text>
+    <view class="title">联系方式</view>
+    <input value="{{input7}}" bindinput="input7" placeholder="请输入联系电话"></input>
+  </view>
+
+  <view class="cu-bar">
+    <view class="action sub-title">
+      <text class="text-xl text-bold  text-blue cuIcon-title">在校经历</text>
+      <text class="text-ABC"></text>
+      <!-- last-child选择器-->
+    </view>
+  </view>
+
+  <view class="padding bg-white">
+  <textarea value="{{input8}}" maxlength="-1"  bindinput="input8" placeholder="请编辑在校经历" class="text-cut padding lights"></textarea>
+</view>
+
+
+<view class="cu-bar">
+    <view class="action sub-title">
+      <text class="text-xl text-bold text-blue cuIcon-title">项目经历/技能证书</text>
+      <text class="text-ABC text-blue"></text>
+      <!-- last-child选择器-->
+    </view>
+  </view>
+
+  <view class="padding bg-white">
+  <textarea value="{{input9}}" maxlength="-1"  bindinput="input9" placeholder="请编辑项目经历/技能证书" class="text-cut padding  light " ></textarea>
+</view>
+
+<view class="cu-bar">
+    <view class="action sub-title">
+      <text class="text-xl text-bold text-blue cuIcon-title">个人荣誉</text>
+      <text class="text-ABC text-blue"></text>
+      <!-- last-child选择器-->
+    </view>
+  </view>
+
+  <view class="padding bg-white">
+  <textarea value="{{input10}}" maxlength="-1" bindinput="input10"placeholder="请编辑个人荣誉" class="text-cut padding  light " ></textarea>
+</view>
+
+
+<view class="cu-bar margin-top">
+    <view class="action">
+      <text class="cuIcon-camera xl"></text>证件照
+    </view>
+  </view>
+
+  <view class="cu-form-group">
+    <view class="grid col-4 grid-square flex-sub">
+      <view class="bg-img" wx:for="{{imageList}}" wx:key="item" bindtap="ViewImage" data-url="{{imageList[index]}}">
+        <image src='{{imageList[index]}}' mode='aspectFill'></image>
+        <view class="cu-tag bg-red" catchtap="DelImg" data-index="{{index}}">
+          <text class="cuIcon-close"></text>
+        </view>
+      </view>
+      <view class="solids" bindtap="chooseImg" wx:if="{{imageList.length<1}}">
+        <text class="cuIcon-cameraadd"></text>
+      </view>
+    </view>
+  </view>
+  
+  <view class="cu-bar btn-group">
+    <button bindtap="publish" class="cu-btn bg-yellow shadow-blur">编辑简历</button>
+  </view>

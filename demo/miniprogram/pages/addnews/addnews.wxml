@@ -1,0 +1,48 @@
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+    <view slot="content">我要招聘</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<view class="cu-form-group">
+    <view class="title"><text style="color: yellow;">*</text>标题</view>
+    <input placeholder="请输入标题" bindinput="inputNews" data-item="title"></input>
+    <text class="error-msg" wx:if="{{titleError}}">{{titleError}}</text>
+</view>
+
+<view class="cu-form-group">
+    <view class="title"><text style="color: yellow;">*</text>发布人</view>
+    <input placeholder="请输入姓名" bindinput="inputNews" data-item="publisher"></input>
+    <text class="error-msg" wx:if="{{publisherError}}">{{publisherError}}</text>
+</view>
+
+<view class="cu-form-group align-start">
+    <view class="title"><text style="color: red;">*</text>内容</view>
+    <textarea style="height:300rpx;" maxlength="-1" bindinput="inputNews" placeholder="请输入内容" data-item="content"></textarea>
+</view>
+
+<view class="cu-bar">
+    <view class="action">图片上传</view>
+    <view class="action">{{imgList.length}}/9</view>
+</view>
+
+<view class="cu-form-group">
+    <view class="grid col-4 grid-square flex-sub">
+        <view class="bg-img" wx:for="{{imgList}}" wx:key="item" bindtap="ViewImage" data-url="{{imgList[index]}}">
+            <image src='{{imgList[index]}}' mode='aspectFill'></image>
+            <view class="cu-tag bg-red" catchtap="DelImg" data-index="{{index}}">
+                <text class="cuIcon-close"></text>
+            </view>
+        </view>
+        <view class="solids" bindtap="ChooseImage">
+            <text class="cuIcon-cameraadd"></text>
+        </view>
+    </view>
+</view>
+
+<view class="padding flex flex-column margin-sm radius-lg">
+    <button class="cu-btn bg-yellow margin-tb-sm lg" bind:tap="submitForm" disabled="{{isSubmitting}}">提交</button>
+</view>
+
+<!-- 提交中提示 -->
+<view wx:if="{{isSubmitting}}" class="loading-msg">提交中...</view>

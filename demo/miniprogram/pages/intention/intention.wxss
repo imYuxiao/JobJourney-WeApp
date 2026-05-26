@@ -1,0 +1,4 @@
+/* pages/intention/intention.wxss */
+page{
+    background-color:white;
+}

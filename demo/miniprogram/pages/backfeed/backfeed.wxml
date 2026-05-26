@@ -1,0 +1,24 @@
+<!--pages/backfeed/backfeed.wxml-->
+
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">意见反馈</view>
+  <view style="font-size: 30rpx;" class="icon-back" slot="backText">返回</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<view class="cu-bar">
+    <view class="action sub-title">
+      <text class="text-xl text-bold cuIcon-title">请输入您的意见</text>
+      <text class="text-ABC"></text>
+  
+    </view>
+  </view>
+
+<view class="padding bg-white">
+  <textarea maxlength="-1"  bindinput="input" placeholder="期待您的宝贵意见" class="text-cut padding light"></textarea>
+</view>
+
+<view class="cu-bar btn-group">
+    <button bindtap="pub" class="cu-btn bg-yellow shadow-blur">反馈</button>
+  </view>

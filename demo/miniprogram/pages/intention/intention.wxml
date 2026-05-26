@@ -1,0 +1,45 @@
+<!--pages/intention/intention.wxml-->
+
+
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">求职意向</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<view class="flex  padding-xs justify-start">
+        <view class=" light padding-sm margin-xs radius text-xxl">想找什么工作？</view>
+      </view>
+
+      <view class="cu-bar solid-bottom">
+  <view class="action">
+    <text class="cuIcon-titles text-blue"></text>求职期望
+  </view>
+</view>
+
+<view class="cu-form-group margin-top-sm">
+    <view class="title">行业</view>
+    <input bindinput="input1" value="{{input1}}" placeholder="请输入预期行业"></input>
+  </view>
+  <view class="cu-form-group margin-top-sm">
+    <view class="title">工作地点</view>
+    <input bindinput="input2" value="{{input2}}" placeholder="请输入预期工作地点"></input>
+  </view>
+  <view class="cu-form-group margin-top-sm">
+    <view class="title">预期薪酬</view>
+    <input bindinput="input3" value="{{input3}}" placeholder="请输入预期薪酬"></input>
+  </view>
+
+  <view class="cu-form-group">
+    <view class="title">状态</view>
+    <picker bindchange="PickerChange2" value="{{index2}}" range="{{picker2}}">
+      <view class="picker">
+        {{index2?picker2[index2]:'请选择就业状态'}}
+      </view>
+    </picker>
+  </view>
+
+
+  <view class="cu-bar btn-group">
+    <button bindtap="publish" class="cu-btn bg-yellow shadow-blur">保存</button>
+  </view>

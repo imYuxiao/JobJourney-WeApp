@@ -1,0 +1,60 @@
+scroll-view {
+  padding: 0 15px; /* 左右间距 */
+}
+
+.cu-item {
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* 添加阴影效果 */
+}
+
+.text-content {
+  margin-bottom: 20px; /* 内容和标签/图片之间的间距 */
+}
+
+.tags {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* 为标题设置较大的字体 */
+.title {
+  font-size: 22px; /* 调整为你想要的大小 */
+  font-weight: bold; /* 如果你希望标题更突出，可以加粗 */
+  line-height: 1.5; /* 调整行高，增加可读性 */
+  margin-bottom: 15px; /* 标题和其他内容之间的间距 */
+}
+
+/* 将按钮的父容器设置为相对定位 */
+.parent-container {
+  position: relative;
+  height: 100%; /* 或者设置一个固定的高度 */
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+}
+
+/* 按钮样式 */
+.cu-btn {
+  display: inline-block;
+  min-width: 200px; /* 设置按钮的最小宽度 */
+  padding: 10px 20px; /* 根据需要调整内边距 */
+  font-size: 16px; /* 根据需要调整字体大小 */
+  cursor: pointer;
+  border: none;
+  border-radius: 5px; /* 根据需要调整圆角 */
+  background-color: blue; /* 按钮背景颜色 */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 按钮阴影效果 */
+  color: white; /* 按钮文字颜色 */
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.cu-btn:hover {
+  background-color: #0056b3; /* 鼠标悬停时的背景颜色 */
+  transform: translateY(-2px); /* 鼠标悬停时的阴影效果 */
+}

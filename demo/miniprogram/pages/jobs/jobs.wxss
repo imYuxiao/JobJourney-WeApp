@@ -1,0 +1,27 @@
+.tags {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap; /* 允许换行 */
+  gap: 12px; /* 标签之间的间距 */
+}
+
+.cu-tag {
+  padding: 8px 16px; /* 增大内边距 */
+  font-size: 14px; /* 增大文字大小 */
+  border-radius: 20px; /* 增大圆角，使标签更圆润 */
+  color: #333; /* 黑色文字 */
+  background-color: #e0e0e0; /* 浅灰背景 */
+  text-align: center;
+  white-space: nowrap; /* 防止文字自动换行 */
+}
+
+/* 为标题设置较大的字体 */
+.title {
+  font-size: 22px !important; /* 强制加大字体大小 */
+  font-weight: bold; /* 加粗标题 */
+  line-height: 1.8; /* 增加行高，提升可读性 */
+  margin-bottom: 25px; /* 增加标题和下方内容的间距 */
+  color: #333; /* 设置字体颜色为黑色 */
+}
+
+

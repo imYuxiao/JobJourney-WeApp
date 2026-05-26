@@ -1,0 +1,63 @@
+<!--pages/information/information.wxml-->
+<!--pages/template/user/user02/user02.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">个人中心</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<!-- 页面 -->
+<view class="">
+  <!-- 顶部个人信息 -->
+  <view class="bg-transparent">
+    <view class="flex padding">
+      <view class="padding-lr-xs">
+        <image bind:tap="choose" class="cu-avatar lg round" src="{{info.profile}}">
+        </image>
+      </view>
+      <view class="padding-xs text-xl text-black">
+        <view wx:if="{{!check}}">简历信息未完善</view>
+        <view wx:if="{{check}}">{{info.name}}</view>
+      </view>
+    </view>
+  </view>
+ 
+
+  <!-- 常用功能 -->
+  <view class="cu-bar col-4 no-border" style="background-color: transparent;">
+    <view class="action">
+      <text class="text-lg text-black">常用功能</text>
+    </view>
+  </view>
+  <view class="cu-list grid col-4 no-border text-black padding-bottom" style="background-color: transparent;">
+    <view class="cu-item" wx:for="{{iconList}}" wx:key="idx" bindtap="{{item.bindtap}}">
+      <view class="cuIcon-{{item.icon}} text-{{item.color}} text-shadow" style="font-size: 56rpx;">
+        <view class="cu-tag badge" wx:if="{{item.badge!=0}}">
+          <block wx:if="{{item.badge!=1}}">{{item.badge>99?"99+":item.badge}}</block>
+        </view>
+      </view>
+      <text>{{item.name}}</text>
+    </view>
+  </view>
+
+ 
+  <!-- 其他功能 -->
+  <view class="cu-bar col-4 no-border" style="background-color: transparent;">
+    <view class="action">
+      <text class="text-lg text-black">其他功能</text>
+    </view>
+  </view>
+  <view class="cu-list grid col-4 no-border text-black padding-bottom" style="background-color: transparent;">
+    <view class="cu-item" wx:for="{{iconOtherList}}" wx:key="idx" bindtap="{{item.bindtap}}">
+      <view class="cuIcon-{{item.icon}} text-{{item.color}} text-shadow" style="font-size: 56rpx;">
+        <view class="cu-tag badge" wx:if="{{item.badge!=0}}">
+          <block wx:if="{{item.badge!=1}}">{{item.badge>99?"99+":item.badge}}</block>
+        </view>
+      </view>
+      <text>{{item.name}}</text>
+    </view>
+  </view>
+</view>
+
+
+

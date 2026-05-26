@@ -1,0 +1,7 @@
+<!--pages/detail/detail.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">兼职详情</view>
+</cu-custom>
+
+
+

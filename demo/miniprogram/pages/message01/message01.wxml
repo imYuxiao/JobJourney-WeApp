@@ -1,0 +1,33 @@
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">与 {{author}} 的聊天</view>
+</cu-custom>
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<view style="padding-bottom: 84rpx;">
+  <view class="cu-chat">
+    <block wx:for="{{chatMessages}}" wx:key="index">
+      <!-- 自己的消息 -->
+      <view wx:if="{{item.type === 'self'}}" class="cu-item self">
+        <view class="main">
+          <view class="time" style="text-align: left; margin-bottom: 4rpx;">{{item.time}}</view>
+          <view class="content bg-green shadow">{{item.content}}</view>
+        </view>
+      </view>
+      <!-- 对方的消息 -->
+      <view wx:if="{{item.type === 'other'}}" class="cu-item">
+        <view class="cu-avatar radius" style="background-image:url({{avatar}});"></view>
+        <view class="main">
+          <view class="content shadow">{{item.content}}</view>
+          <view class="time">{{item.time}}</view>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <!-- 底部输入框 -->
+  <view class="cu-bar foot input {{InputBottom!=0?'cur':''}}" style="bottom:{{InputBottom}}px">
+    <input class="solid-bottom" bindfocus="InputFocus" bindblur="InputBlur" bindinput="onInputChange" value="{{inputContent}}" placeholder="请输入消息" />
+    <button class="cu-btn bg-green shadow" bindtap="sendMessage">发送</button>
+  </view>
+</view>
+

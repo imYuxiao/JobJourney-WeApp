@@ -1,0 +1,88 @@
+<!--pages/center/center.wxml-->
+<!--pages/homePage/homePage.wxml-->
+<cu-custom bgColor="bg-gradual-yellow" isBack="{{false}}">
+    <view slot="content" class="textFont">主页</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpeg' mode='widthFix' style="position:absolute;width:100%;opacity: {{0.6}};"></image>
+
+<!-- 页面 -->
+<view class="">
+    <!-- 顶部个人信息 -->
+    <view class="bg-white">
+        <view class="flex padding">
+            <view class="padding-lr-xs">
+                <view class="cu-avatar lg round" style="background-image:url(https://image.meiye.art/Fha6tqRTIwHtlLW3xuZBJj8ZXSX3?imageMogr2/thumbnail/450x/interlace/1);">
+                </view>
+            </view>
+            <view class="padding-xs text-xl text-black">
+                <view>Hello，{{user.name}}</view>
+            </view>
+        </view>
+    </view>
+    <!-- 基本数据 -->
+    <view scroll-x class="cu-list bg-white col-4 no-border padding-lr-xs radius-lg-bottom bg-gray nav text-center">
+        <view class="cu-item">
+            <view class="text-black text-bold text-xxl">
+                29
+            </view>
+            <text>沟通次数</text>
+        </view>
+        <view class="cu-item">
+            <view class="text-black text-bold text-xxl">
+                4
+            </view>
+            <text>任职次数</text>
+        </view>
+        <view class="cu-item">
+            <view class="text-black text-bold text-xxl">
+                3
+            </view>
+            <text>收藏次数</text>
+        </view>
+    </view>
+    <!-- 常用功能 -->
+    <view class="cu-list textFont menu card-menu sm-border margin-top margin-bottom-xl shadow radius-lg">
+        <view class="cu-item arrow">
+            <view class="content" bindtap="to_personInformation">
+                <text class="cuIcon-myfill text-brown"></text>
+                <text class="text-bold">个人信息</text>
+            </view>
+        </view>
+        <view class="cu-item arrow" bindtap="to_Selftest" data-url="/pages/about/appreciate/appreciate">
+            <view class="content">
+                <text class="cuIcon-copy text-green"></text>
+                <text class="text-bold">面试刷题</text>
+            </view>
+        </view>
+        <view class="cu-item arrow" bindtap="to_Selftest" data-url="/pages/about/appreciate/appreciate">
+            <view class="content">
+                <text class="cuIcon-copy text-green"></text>
+                <text class="text-bold">在线简历</text>
+            </view>
+        </view>
+        <view class="cu-item arrow" bindtap="to_suggestion" data-url="/pages/about/appreciate/appreciate">
+            <view class="content">
+                <text class="cuIcon-post text-green"></text>
+                <text class="text-bold">意见反馈</text>
+            </view>
+        </view>
+        <view class="cu-item arrow" bindtap="to_thankFor" data-url="/pages/about/appreciate/appreciate">
+            <view class="content">
+                <text class="cuIcon-wefill text-green"></text>
+                <text class="text-bold">致谢</text>
+            </view>
+        </view>
+        <view class="cu-item arrow" bindtap="to_concluding" data-url="/pages/about/appreciate/appreciate">
+            <view class="content">
+                <text class="cuIcon-link text-green"></text>
+                <text class="text-bold">关于</text>
+            </view>
+        </view>
+
+    </view>
+
+
+    <!-- 其他功能 -->
+
+</view>

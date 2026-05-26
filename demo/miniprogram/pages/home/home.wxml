@@ -1,0 +1,20 @@
+<cu-custom bgColor="bg-gradual-blue" isBack="{{true}}">
+    <view slot="content">主页</view>
+</cu-custom>
+
+<swiper class="card-swiper {{DotStyle?'square-dot':'round-dot'}}" indicator-dots="true" circular="true" previousMargin="0.01rpx" indicator-color="#8799a3" indicator-active-color="#0081ff" autoplay="{{true}}" interval="{{2000}}">
+    <swiper-item wx:for="{{swiperList}}" wx:key="item" class="{{cardCur==index?'cur':''}}">
+        <view class="swiper-item">
+            <image src="{{item.url}}" mode="aspectFill"></image>
+        </view>
+    </swiper-item>
+</swiper>
+
+<view class="cu-list grid col-{{gridCol}} {{gridBorder?'':'no-border'}}">
+    <view class="cu-item" wx:for="{{iconList}}" wx:key="item.id">
+        <view>
+            <image style="width:80rpx;height: 80rpx;" src="{{item.url}}" bind:tap="enterApplication" data-page="{{item.page}}" data-lock="{{item.lock}}" data-auth="{{item.auth}}" ></image>
+            <text>{{item.name}}</text>
+        </view>
+    </view>
+</view>

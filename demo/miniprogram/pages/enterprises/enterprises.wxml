@@ -1,0 +1,27 @@
+<!--pages/enterprises/enterprises.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+    <view slot="content">热门公司</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.3}}; "></image>
+
+<view class="cu-list menu-avatar">
+    <view class="cu-item" wx:for="{{company}}" wx:key="_id">
+        <view class="cu-avatar radius lg" style="background-image:url({{item.url}});"></view>
+        <view class="content">
+            <view class="text-black">
+                <text class="text-cut">{{item.name}}</text>
+            </view>
+            <view class="text-gray text-sm flex">
+                <text class="text-cut">{{item.quality}}</text>
+            </view>
+            <view class="text-gray text-sm flex">
+                <text class="text-cut">{{item.slogan}}</text>
+            </view>
+        </view>
+        <view class="action">
+            <view class="text-yellow text-lg">{{item.wages}}</view>
+        </view>
+    </view>
+</view>
+

@@ -1,0 +1,21 @@
+<!--pages/account/account.wxml-->
+
+
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">账号安全</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.6}}; "></image>
+
+<view class="cu-form-group margin-top-sm">
+    <view class="title">手机</view>
+    <input value="{{input1}}" placeholder="请输入手机号"></input>
+  </view>
+  <view class="cu-form-group margin-top-sm">
+    <view class="title">安全邮箱</view>
+    <input  value="{{input2}}" placeholder="请输入邮箱"></input>
+  </view>
+
+  <view class="cu-bar btn-group">
+    <button class="cu-btn bg-yellow shadow-blur">保存</button>
+  </view>

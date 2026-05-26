@@ -1,0 +1,13 @@
+/* pages/postings/postings.wxss */
+.first-element {
+    background-color: lightgrey;
+    padding: 10px;
+}
+
+.second-element {
+    background-color: lightyellow;
+    padding: 10px;
+    margin-top: 0rpx;
+    /* 为第二个元素设置顶部外边距 */
+}
+

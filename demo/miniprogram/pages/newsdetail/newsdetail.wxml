@@ -1,0 +1,36 @@
+<!--pages/newsdetail/newsdetail.wxml-->
+<cu-custom bgColor="bg-gradual-green" isBack="{{true}}">
+    <view slot="content">新闻页面</view>
+</cu-custom>
+
+<swiper class="screen-swiper {{DotStyle?'square-dot':'round-dot'}}" indicator-dots="true" circular="true" autoplay="true" interval="5000" duration="500">
+  <swiper-item wx:for="{{news.urls}}" wx:key="item">
+    <image src="{{item}}" mode="aspectFill"></image>
+    <video src="{{item}}" autoplay loop muted show-play-btn="{{false}}" controls="{{false}}" objectFit="cover" wx:if="{{item.type=='video'}}"></video>
+  </swiper-item>
+</swiper>
+
+<view class="cu-card dynamic {{isCard?'no-card':'margin'}}" data-news="{{item}}">
+  <view class="cu-item shadow">
+    <view class="cu-list menu-avatar"> 
+      <view class="cu-item">
+        <view class="cu-avatar round lg" style="background-image:url(https://image.meiye.art/FlqKg5bugFQD5Qzm_QhGM7ET4Mtx?imageMogr2/thumbnail/450x/interlace/1);"></view>
+        <view class="content flex-sub">
+          <view>{{news.publisher}}</view>
+          <view class="text-gray text-sm flex justify-between">
+            {{news.time}}
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="text-content">
+      {{news.title}}
+    </view>
+    <view class="grid flex-sub padding-lr {{isCard?'col-3 grid-square':'col-1'}}">
+      <image style="height: 200px;" src="{{news.urls[0]}}"></image>
+    </view>
+    <view class="text-content bg-whitetext-gray" bg-white>
+      {{news.content}}
+    </view>
+  </view>
+</view>

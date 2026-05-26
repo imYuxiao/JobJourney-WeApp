@@ -1,0 +1,64 @@
+{
+  "pages": [
+    "pages/start/start",
+    "pages/work/work",
+    "pages/jobs/jobs",
+    "pages/Resume/Resume",
+    "pages/forget/forget",
+    "pages/information/information",
+    "pages/edit_resume/edit_resume",
+    "pages/account/account",
+    "pages/backfeed/backfeed",
+    "pages/privacy/privacy",
+    "pages/note/note",
+    "pages/pub_resume/pub_resume",
+    "pages/intention/intention",
+    "pages/center/center",
+    "pages/skills-info/skills-info",
+    "pages/home/home",
+    "pages/news/news",
+    "pages/detail/detail",
+    "pages/skills/skills",
+    "pages/message03/message03",
+    "pages/enterprises/enterprises",
+    "pages/postings/postings",
+    "pages/message02/message02",
+    "pages/message/message",
+    "pages/message01/message01",
+    "pages/addnews/addnews"
+  ],
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/work/work",
+        "text": "职位",
+        "iconPath": "images/tabbar/work.png",
+        "selectedIconPath": "images/tabbar/work.png"
+      },
+      {
+        "pagePath": "pages/message02/message02",
+        "text": "聊天",
+        "iconPath": "images/tabbar/chat.png",
+        "selectedIconPath": "images/tabbar/chat.png"
+      },
+      {
+        "pagePath": "pages/information/information",
+        "text": "我的",
+        "iconPath": "images/tabbar/information.png",
+        "selectedIconPath": "images/tabbar/information.png"
+      }
+    ]
+  },
+  "window": {
+    "navigationStyle": "custom"
+  },
+  "usingComponents": {
+    "cu-custom": "/colorui/components/cu-custom/cu-custom"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "我们需要您的位置信息来提供相关服务"
+    }
+  },
+    "sitemapLocation": "sitemap.json"
+}

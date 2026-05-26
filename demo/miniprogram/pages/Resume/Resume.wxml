@@ -1,0 +1,97 @@
+<!-- pages/Resume/Resume.wxml -->
+
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+  <view slot="content">在线简历</view>
+</cu-custom>
+
+<image class="backgroundImage" src='/images/bg2.jpg' mode='widthFix' style="position: absolute; width: 100%; opacity: {{0.3}}; "></image>
+
+<view style="position: fixed; z-index: 100; opacity: 50%; margin-left: 85vw; margin-top: 70vh;">
+  <image bindtap="to_pub_myResume" style="width: 95rpx; height: 95rpx; border-radius: 50%;" src="../../images/add.png"></image>
+</view>
+
+<view class="margin-xs">
+  <view class="bg-transparent radius-lg" style="min-height: 90vh;">
+    <view class="flex margin-lr-sm padding-tb justify-start">
+      <image class="bg-img radius margin-lr-xs" src="{{info.profile}}" style="height: 230rpx; width: 160rpx;">
+      </image>
+      <view class="text-black margin-left-sm" style="width: 480rpx;">
+        <view class="text-left margin-top-sm">
+          <text class="text-xxl text-black text-bold">姓名: {{info.name || '暂无姓名'}}</text>
+        </view>
+        <view class="text-left margin-top-xs">
+          <text class="text-black">年龄： {{info.age || '暂无年龄'}}</text>
+        </view>
+        <view class="text-left margin-top-xs">
+          <text class="text-black">性别： {{info.sex || '暂无性别'}}</text>
+        </view>
+        <view class="text-left margin-top-xs">
+          <text class="text-black">电话/邮箱： {{info.phone || '暂无电话/邮箱'}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="padding-tb solid-bottom">
+      <view class="flex text-center bg-transparent">
+        <view class="flex flex-sub flex-column">
+          <view class="text-l text-black text-bold">{{info.cer}}</view>
+          <view class="margin-top-xs text-sm text-gray">
+            学历
+          </view>
+        </view>
+        <view class="flex flex-sub flex-column">
+          <view class="text-l text-black text-bold">{{info.alma}}</view>
+          <view class="margin-top-xs text-sm text-gray">
+            毕业院校
+          </view>
+        </view>
+        <view class="flex flex-sub flex-column">
+          <view class="text-l text-black text-bold">{{info.major}}</view>
+          <view class="margin-top-xs text-sm text-gray">
+            专业
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 修改背景为透明 -->
+    <view class="margin-tb-sm margin-left text-black text-bold text-lg">
+      教育经历
+    </view>
+
+    <view class="cu-list menu margin-tb-lg padding-bottom solid-bottom" style="background-color: transparent;">
+      <view class="cu-item" style="height: 120rpx;">
+        <view class="content">
+          <text class="text-black text-bold padding-lr-sm text-sm">{{info.exp1}}</text>
+        </view>
+      </view>
+      <view class="cu-item" style="height: 120rpx;">
+        <view class="content">
+          <text class="text-black text-bold padding-lr-sm text-sm">{{info.exp2}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="margin-tb-xs margin-left text-black text-bold text-lg">
+      在校经历
+    </view>
+    <view class="margin padding-bottom" style="line-height: 48rpx;">
+      {{info.school_exp}}
+    </view>
+
+    <view class="margin-tb-xs margin-left text-black text-bold text-lg">
+      项目经历/技能证书
+    </view>
+    <view class="margin padding-bottom" style="line-height: 48rpx;">
+      {{info.prj_exp}}
+    </view>
+
+    <view class="margin-tb-xs margin-left text-black text-bold text-lg">
+      个人荣誉
+    </view>
+    <view class="margin padding-bottom" style="line-height: 48rpx;">
+      {{info.award}}
+    </view>
+
+  </view>
+</view>

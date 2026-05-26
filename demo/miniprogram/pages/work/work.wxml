@@ -1,0 +1,10 @@
+<!--pages/work/work.wxml-->
+<cu-custom bgColor="bg-yellow" isBack="{{true}}">
+    <view slot="content">发现新机会</view>
+</cu-custom>
+
+<cloud-template-guide />
+<view class="wrap">
+  <goods-category level="{{2}}" custom-class="goods-category-class" category="{{cates}}" bind:changeCategory="onChange" />
+  <t-toast id="t-toast" />
+</view>
